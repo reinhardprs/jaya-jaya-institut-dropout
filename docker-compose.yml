@@ -1,0 +1,23 @@
+services:
+  postgres-student:
+    image: postgres:16-alpine
+    container_name: postgres-student
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student123
+      POSTGRES_DB: jaya_students
+    ports:
+      - "5434:5432"
+    volumes:
+      - ./dashboard_data.csv:/tmp/dashboard_data.csv:ro
+      - ./init_db.sql:/docker-entrypoint-initdb.d/init_db.sql:ro
+
+  metabase-student:
+    image: metabase/metabase:latest
+    container_name: metabase-student
+    ports:
+      - "3001:3000"
+    depends_on:
+      - postgres-student
+    volumes:
+      - ./metabase.db.mv.db:/metabase.db/metabase.db.mv.db
