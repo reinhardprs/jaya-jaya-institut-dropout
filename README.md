@@ -122,15 +122,17 @@ Setelah dijalankan, buka `http://localhost:8501` pada browser.
 
 **Link prototype lokal:** `http://localhost:8501`
 
+**Repositori GitHub:** `https://github.com/reinhardprs/jaya-jaya-institut-dropout`
+
 **Panduan deploy ke Streamlit Community Cloud:**
 
-1. Unggah folder `submission/` ke repositori GitHub (pastikan `app.py`, `requirements.txt`, folder `model/`, dan `data.csv` ikut terunggah).
-2. Buka `https://share.streamlit.io` dan login menggunakan akun GitHub.
-3. Klik **Create app** lalu pilih repositori, branch, dan file utama `app.py`.
+1. Buka `https://share.streamlit.io` dan login menggunakan akun GitHub.
+2. Klik **Create app** lalu pilih **Deploy a public app from GitHub**.
+3. Isi Repository: `reinhardprs/jaya-jaya-institut-dropout`, Branch: `main`, Main file path: `app.py`.
 4. Klik **Deploy**. Streamlit akan memasang dependencies dari `requirements.txt`.
 5. Salin URL publik yang dihasilkan (format `https://<nama-app>.streamlit.app`) dan cantumkan pada bagian ini.
 
-**Link prototype (Streamlit Community Cloud):** `https://<nama-app>.streamlit.app` *(isi setelah deploy sesuai panduan di atas)*
+**Link prototype (Streamlit Community Cloud):** `https://<nama-app>.streamlit.app` *(isi setelah deploy sesuai panduan di atas — repositori sudah siap dan berhasil diunggah)*
 
 ## Conclusion
 
