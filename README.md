@@ -132,7 +132,7 @@ Setelah dijalankan, buka `http://localhost:8501` pada browser.
 4. Klik **Deploy**. Streamlit akan memasang dependencies dari `requirements.txt`.
 5. Salin URL publik yang dihasilkan (format `https://<nama-app>.streamlit.app`) dan cantumkan pada bagian ini.
 
-**Link prototype (Streamlit Community Cloud):** `https://<nama-app>.streamlit.app` *(isi setelah deploy sesuai panduan di atas — repositori sudah siap dan berhasil diunggah)*
+**Link prototype (Streamlit Community Cloud):** https://reinhardprs-jaya-jaya-institut-dropout-app-tykznx.streamlit.app/
 
 ## Conclusion
 
