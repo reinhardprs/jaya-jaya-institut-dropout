@@ -59,6 +59,7 @@ submission/
 ├── dashboard_data.csv
 ├── init_db.sql
 ├── docker-compose.yml
+├── Dockerfile
 ├── metabase.db.mv.db
 ├── requirements.txt
 ├── reinhardprs-dicoding-dashboard.png
@@ -113,6 +114,13 @@ streamlit run app.py
 ```
 
 Setelah dijalankan, buka `http://localhost:8501` pada browser.
+
+Alternatif menjalankan dengan Docker:
+
+```bash
+docker build -t jaya-student-app .
+docker run -p 8501:8501 jaya-student-app
+```
 
 **Fitur prototype:**
 
