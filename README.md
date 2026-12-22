@@ -1,8 +1,8 @@
 # Proyek Akhir: Menyelesaikan Permasalahan Perusahaan Edutech — Jaya Jaya Institut
 
 - **Nama:** reinhardprs
-- **Email:** -
-- **Id Dicoding:** -
+- **Email:** reinhardprs@gmail.com
+- **Id Dicoding:** reinhardprs
 
 ## Business Understanding
 
@@ -62,7 +62,7 @@ submission/
 ├── Dockerfile
 ├── metabase.db.mv.db
 ├── requirements.txt
-├── reinhardprs-dicoding-dashboard.png
+├── reinhardprs-dashboard.png
 └── README.md
 ```
 
@@ -100,7 +100,7 @@ Dashboard berisi KPI dan visualisasi berikut:
 - **Rata-rata Mata Kuliah Lulus per Semester** dan **Rata-rata Nilai per Semester** berdasarkan status mahasiswa.
 - **Rata-rata Approval Rate per Status:** Graduate 90,2%, Enrolled 66,9%, Dropout 33,9%.
 
-Screenshot dashboard tersedia pada `reinhardprs-dicoding-dashboard.png`.
+Screenshot dashboard tersedia pada `reinhardprs-dashboard.png`.
 
 ## Menjalankan Sistem Machine Learning
 
@@ -138,7 +138,7 @@ docker run -p 8501:8501 jaya-student-app
 2. Klik **Create app** lalu pilih **Deploy a public app from GitHub**.
 3. Isi Repository: `reinhardprs/jaya-jaya-institut-dropout`, Branch: `main`, Main file path: `app.py`.
 4. Klik **Deploy**. Streamlit akan memasang dependencies dari `requirements.txt`.
-5. Salin URL publik yang dihasilkan (format `https://<nama-app>.streamlit.app`) dan cantumkan pada bagian ini.
+5. Setelah deploy selesai, salin URL publik aplikasi Streamlit Community Cloud yang dihasilkan.
 
 **Link prototype (Streamlit Community Cloud):** https://reinhardprs-jaya-jaya-institut-dropout-app-tykznx.streamlit.app/
 

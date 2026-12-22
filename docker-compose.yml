@@ -13,7 +13,7 @@ services:
       - ./init_db.sql:/docker-entrypoint-initdb.d/init_db.sql:ro
 
   metabase-student:
-    image: metabase/metabase:latest
+    image: metabase/metabase:v0.66.2.1
     container_name: metabase-student
     ports:
       - "3001:3000"
